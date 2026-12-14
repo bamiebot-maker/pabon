@@ -1,4 +1,4 @@
-import { createPabonApp } from '../server/index.ts';
+import { createPabonApp } from '../server/index.js';
 
 const app = createPabonApp();
 

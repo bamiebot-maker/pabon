@@ -2,7 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import fs from 'node:fs';
 import path from 'node:path';
-import { matchSceneForPrompt, remixOpenuiLang, SCENE_TEMPLATES } from './openuiScenes.ts';
+import { matchSceneForPrompt, remixOpenuiLang, SCENE_TEMPLATES } from './openuiScenes.js';
 
 // Load local .env if present (Node 24 native)
 const envPath = path.join(process.cwd(), '.env');
